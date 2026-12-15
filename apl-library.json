@@ -1,0 +1,20 @@
+{
+  "name": "cmdkit",
+  "package": "cmdkit",
+  "version": "1.0.0",
+  "title": "مكتبة cmdkit للغة APL",
+  "description": "مكتبة cmdkit للغة APL. كلمات عربية للغة APL تلف حزمة cmdkit.",
+  "entry": "cmdkit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cmdkit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cmdkit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cmdkit"
+}
